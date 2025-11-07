@@ -18,6 +18,16 @@ class Settings(BaseSettings):
     GEMINI_API_KEY: str
     GEMINI_MODEL_NAME: str 
 
+    # Embedding model
+    EMBEDDING_MODEL_NAME: str
+
+    # Vector Store
+    VS_DB_NAME: str
+    VS_DB_USER: str
+    VS_DB_PASSWORD: str
+    VS_DB_HOST: str
+    VS_DB_PORT: str
+
     # App 
     HOST: str 
     PORT: str 
